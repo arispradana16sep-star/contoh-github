@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DREAM WITH YOU — 2026 Catalogue</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.5;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(30, 41, 59, 0.72)),
+              url('./images/tincase.jpg') center/cover no-repeat;
+      color: #ffffff;
+      text-align: center;
+      padding: 3rem 1.25rem;
+    }
+
+    header .tagline {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #93c5fd;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    /* Navigasi Seri */
+    .nav-seri {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.85rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+    }
+
+    .nav-seri a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #334155;
+      background-color: #f1f5f9;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-seri a:hover {
+      background-color: #0f172a;
+      color: #ffffff;
+    }
+
+    /* Container Utama */
+    .container {
+      max-width: 1120px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .bagian-seri {
+      margin-bottom: 3.25rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .header-seri {
+      margin-bottom: 1.25rem;
+      border-left: 4px solid #0f172a;
+      padding-left: 0.85rem;
+    }
+
+    .header-seri h2 {
+      font-size: 1.4rem;
+      color: #0f172a;
+    }
+
+    .header-seri p {
+      font-size: 0.88rem;
+      color: #64748b;
+    }
+
+    /* Grid Katalog */
+    .grid-katalog {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.35rem;
+    }
+
+    /* Link Pembungkus Kartu (Tanpa Mengubah Tampilan) */
+    .link-produk {
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+    }
+
+    /* Kartu Produk */
+    .kartu-produk {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .kartu-produk:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+    }
+
+    .kartu-produk img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background-color: #e2e8f0;
+    }
+
+    .info-produk {
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .badge-seri {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #475569;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .nama-produk {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.45rem;
+    }
+
+    .detail-produk {
+      font-size: 0.86rem;
+      color: #475569;
+      margin-bottom: 1rem;
+      flex-grow: 1;
+    }
+
+    .harga {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #0f172a;
+      padding-top: 0.75rem;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #0f172a;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="tagline">Let's Dream With Us</div>
+    <h1>DREAM WITH YOU — 2026 CATALOGUE</h1>
+    <p>Katalog Koleksi Resmi &bull; '99 Journey &bull; People's Favorite &bull; The Remark(able) &bull; Coolboi &bull; Play That Beat</p>
+  </header>
+
+  <nav class="nav-seri">
+    <a href="#play-that-beat">Play That Beat (CORTIS)</a>
+    <a href="#coolboi">Coolboi</a>
+    <a href="#remarkable">The Remark(able)</a>
+    <a href="#peoples-favorite">People's Favorite</a>
+    <a href="#99-journey">'99 Journey</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- SERI 1: PLAY THAT BEAT (CORTIS) -->
+    <section id="play-that-beat" class="bagian-seri">
+      <div class="header-seri">
+        <h2>PLAY THAT BEAT — Starring CORTIS</h2>
+        <p>Varian Member: Martin, James, Juhoon, Seonghyeon, Keonho</p>
+      </div>
+
+      <div class="grid-katalog">
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="./images/tincase.jpg" alt="Tincase CORTIS">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">Tincase</h3>
+              <p class="detail-produk">Tersedia dalam 3 versi pilihan (Ver. 1, Ver. 2, Ver. 3).</p>
+              <div class="harga">45K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/keychain-cortis.jpg" alt="Keychain CORTIS">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">Keychain (Customizeable)</h3>
+              <p class="detail-produk">Khusus seri CORTIS (Martin, James, Juhoon, Seonghyeon, Keonho).</p>
+              <div class="harga">37K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/cortis-sticker-sheet.jpg" alt="CORTIS Sticker Sheet">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">CORTIS Sticker Sheet</h3>
+              <p class="detail-produk">Lembar stiker edisi grup CORTIS.</p>
+              <div class="harga">26K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/cortis-sticker-member.jpg" alt="CORTIS Sticker Sheet Member Ver">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">CORTIS Sticker Sheet (Member Ver.)</h3>
+              <p class="detail-produk">Pilihan versi member: Martin, James, Juhoon, Seonghyeon, atau Keonho.</p>
+              <div class="harga">23K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/pin-button-cortis.jpg" alt="Pin Button Set">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">Pin Button Set</h3>
+              <p class="detail-produk">Set pin bulat edisi Play That Beat.</p>
+              <div class="harga">20K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/rectangle-pin-cortis.jpg" alt="Rectangle Pin">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">Rectangle Pin</h3>
+              <p class="detail-produk">Tersedia dalam 2 versi pilihan (Ver. 1 &amp; Ver. 2).</p>
+              <div class="harga">16K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/diecut-sticker-cortis.jpg" alt="Diecut Sticker Set">
+            <div class="info-produk">
+              <span class="badge-seri">Play That Beat</span>
+              <h3 class="nama-produk">Diecut Sticker Set</h3>
+              <p class="detail-produk">Set stiker potongan diecut edisi CORTIS.</p>
+              <div class="harga">14K</div>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- SERI 2: COOLBOI -->
+    <section id="coolboi" class="bagian-seri">
+      <div class="header-seri">
+        <h2>COOLBOI — Ahn Keonho</h2>
+        <p>Koleksi edisi #supercool #superchic</p>
+      </div>
+
+      <div class="grid-katalog">
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/the-cool-pouch.jpg" alt="The Cool Pouch">
+            <div class="info-produk">
+              <span class="badge-seri">Coolboi</span>
+              <h3 class="nama-produk">The Cool Pouch</h3>
+              <p class="detail-produk">Pouch serbaguna edisi Coolboi 2009.</p>
+              <div class="harga">45K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/the-cool-keychain.jpg" alt="The Cool Keychain">
+            <div class="info-produk">
+              <span class="badge-seri">Coolboi</span>
+              <h3 class="nama-produk">The Cool Keychain</h3>
+              <p class="detail-produk">Gantungan kunci edisi Ahn Keonho.</p>
+              <div class="harga">35K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/the-cool-sticker.jpg" alt="The Cool Sticker Glitter Laminated">
+            <div class="info-produk">
+              <span class="badge-seri">Coolboi</span>
+              <h3 class="nama-produk">The Cool Sticker (Glitter Laminated)</h3>
+              <p class="detail-produk">Stiker dengan laminasi glitter berkilau.</p>
+              <div class="harga">22K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/the-cool-pin.jpg" alt="The Cool Pin Glossy Laminated">
+            <div class="info-produk">
+              <span class="badge-seri">Coolboi</span>
+              <h3 class="nama-produk">The Cool Pin (Glossy Laminated)</h3>
+              <p class="detail-produk">Pin dengan finishing laminasi glossy.</p>
+              <div class="harga">20K</div>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- SERI 3: THE REMARK(ABLE) -->
+    <section id="remarkable" class="bagian-seri">
+      <div class="header-seri">
+        <h2>THE REMARK(ABLE) — Mark Goods Series</h2>
+        <p>Comes as set (paket lengkap)</p>
+      </div>
+
+      <div class="grid-katalog">
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/the-remarkable-set.jpg" alt="The Remarkable Set">
+            <div class="info-produk">
+              <span class="badge-seri">Mark Goods Series</span>
+              <h3 class="nama-produk">The Remark(able) Full Set</h3>
+              <p class="detail-produk">Berisi: 1 cassette case, 5 artprints, 3 keychain, 4 stickers, 2 bookmark, dan magnet.</p>
+              <div class="harga">60K</div>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- SERI 4: PEOPLE'S FAVORITE -->
+    <section id="peoples-favorite" class="bagian-seri">
+      <div class="header-seri">
+        <h2>PEOPLE'S FAVORITE</h2>
+        <p>Line Up: NCT DREAM &bull; SEVENTEEN &bull; BOYNEXTDOOR &bull; TOMORROW X TOGETHER</p>
+      </div>
+
+      <div class="grid-katalog">
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/keychain-peoples-favorite.jpg" alt="Keychain Customizeable">
+            <div class="info-produk">
+              <span class="badge-seri">People's Favorite</span>
+              <h3 class="nama-produk">Keychain Customizeable</h3>
+              <p class="detail-produk">Pilihan grup: NCT DREAM, SEVENTEEN, BOYNEXTDOOR, atau TXT.</p>
+              <div class="harga">37K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/sticker-peoples-favorite.jpg" alt="Sticker Sheet Glitter Laminated">
+            <div class="info-produk">
+              <span class="badge-seri">People's Favorite</span>
+              <h3 class="nama-produk">Sticker Sheet (Glitter Laminated)</h3>
+              <p class="detail-produk">Lembar stiker laminasi glitter edisi NCT DREAM, SVT, BND, atau TXT.</p>
+              <div class="harga">20K</div>
+            </div>
+          </article>
+        </a>
+
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
+          <article class="kartu-produk">
+            <img src="images/pin-peoples-favorite.jpg" alt="Pin Button Set Doff Laminated">
+            <div class="info-produk">
+              <span class="badge-seri">People's Favorite</span>
+              <h3 class="nama-produk">Pin Button Set (Doff Laminated)</h3>
+              <p class="detail-produk">Set pin dengan finishing laminasi doff sesuai grup pilihan.</p>
+              <div class="harga">15K</div>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- SERI 5: '99 JOURNEY -->
+    <section id="99-journey" class="bagian-seri">
+      <div class="header-seri">
+        <h2>'99 JOURNEY — Mark Goods Series (Folder Archive)</h2>
+        <p>Toronto &bull; New York &bull; Vancouver &bull; Seoul</p>
+      </div>
+
+      <div class="grid-katalog">
+        <a href="https://LINK-PRE-ORDER-ANDA.com" target="_blank" rel="noopener noreferrer" class="link-produk">
